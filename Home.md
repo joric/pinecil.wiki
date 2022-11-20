@@ -10,7 +10,7 @@ How to use Pinecil V2 Bluetooth Client:
 
 You can download the html page at https://joric.github.io/pinecil and open it locally, it's a single page with no dependencies.
 
-If you want to roll back, backup firmware is here: [backup-firmware-1444f9.zip](https://github.com/joric/IronOS/releases/download/ble-0.01/backup-firmware-1444f9.zip)
+If you want to roll back changes, backup firmware is here: [backup-firmware-1444f9.zip](https://github.com/joric/IronOS/releases/download/ble-0.01/backup-firmware-1444f9.zip)
 
 Video:
 
