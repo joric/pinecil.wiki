@@ -12,4 +12,4 @@ You can download the html page at https://joric.github.io/pinecil and open it lo
 
 Video:
 
-[![](http://img.youtube.com/vi/jtw2HFiw7cI/hqdefault.jpg)](https://youtu.be/jtw2HFiw7cI)
+[![](http://img.youtube.com/vi/3dEI7Qim1t0/hqdefault.jpg)](https://youtu.be/3dEI7Qim1t0)
