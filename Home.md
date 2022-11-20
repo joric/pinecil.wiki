@@ -9,3 +9,7 @@ How to use Pinecil V2 Bluetooth Client:
 * Do not pair the device in the system so it shows up in the browser explorer
 
 You can download the html page at https://joric.github.io/pinecil and open it locally, it's a single page with no dependencies.
+
+Video:
+
+[![](http://img.youtube.com/vi/jtw2HFiw7cI/hqdefault.jpg)](https://youtu.be/jtw2HFiw7cI)
