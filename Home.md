@@ -7,7 +7,7 @@ How to use Pinecil V2 Bluetooth Client:
 * Hold "-" button, connect to USB, flash firmware with `blisp write -c bl70x --reset Pinecilv2_EN.bin`
 * Open https://joric.github.io/pinecil press connect, choose Pinecil, press Pair.
 * Do not pair the device in the system so it shows up in the browser explorer
-* If you want to roll back changes, stock firmware is here: [pinecilv2-release-2.18.zip](https://github.com/joric/IronOS/releases/download/ble-0.01/pinecilv2-release-2.18.zip)
+* If you want to roll back changes, stock firmware is here: [pinecilv2-release-2.18.zip](https://github.com/joric/IronOS/releases/download/ble-0.01/pinecilv2-release-2.18.zip) (long "-" to see version)
 
 You may download the html page at https://joric.github.io/pinecil and open it locally, it's a single page with no dependencies.
 
