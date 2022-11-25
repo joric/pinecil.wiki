@@ -5,12 +5,12 @@ How to use Pinecil V2 Bluetooth Client (https://joric.github.io/pinecil):
 * Download `Pinecilv2_EN.bin` from https://github.com/joric/IronOS/releases/latest
 * Download Blisp flasher from https://github.com/joric/blisp/releases/latest
 * Hold "-" button, connect to USB; flash firmware with `blisp write -c bl70x --reset Pinecilv2_EN.bin`
-* Open https://joric.github.io/pinecil press "Connect", choose "Pinecil", press "Pair".
+* Open https://joric.github.io/pinecil press connect button, choose "Pinecil", press "Pair".
 * If it doesn't show up in the browser explorer - check device name, unpair/disconnect it from elsewhere.
 * To roll back changes, flash stock firmware: [pinecilv2-release-2.18.zip](https://github.com/joric/IronOS/releases/download/v2.18/pinecilv2-release-2.18.zip) or [dev-2.20](https://github.com/joric/IronOS/releases/tag/dev-1444f9) (long "-" to see version).
 
 Video:
 
-[![](http://img.youtube.com/vi/3dEI7Qim1t0/hqdefault.jpg)](https://youtu.be/3dEI7Qim1t0)
+[![](http://img.youtube.com/vi/damRcWwXpbA/hqdefault.jpg)](https://youtu.be/damRcWwXpbA)
 
 You may also download the html page and open it locally, it's a single page with no dependencies.
