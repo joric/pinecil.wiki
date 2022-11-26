@@ -1,4 +1,4 @@
-Welcome to the pinecil wiki!
+Welcome to Joric's Pinecil wiki!
 
 How to use Pinecil V2 Bluetooth Client (https://joric.github.io/pinecil):
 
