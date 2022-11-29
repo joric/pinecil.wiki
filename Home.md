@@ -2,7 +2,7 @@ Welcome to Joric's Pinecil wiki!
 
 How to use Pinecil V2 Bluetooth Client (https://joric.github.io/pinecil):
 
-* Download `Pinecilv2_EN.bin` from https://github.com/joric/IronOS/releases/latest
+* Download `Pinecilv2_EN.bin` from https://github.com/joric/IronOS/releases/latest (IronOS mirror)
 * Download Blisp flasher from https://github.com/joric/blisp/releases/latest
 * Hold "-" button, connect to USB; flash firmware with `blisp write -c bl70x --reset Pinecilv2_EN.bin`
 * Open https://joric.github.io/pinecil press connect button, choose "Pinecil", press "Pair".
@@ -14,3 +14,11 @@ Video:
 [![](http://img.youtube.com/vi/damRcWwXpbA/hqdefault.jpg)](https://youtu.be/damRcWwXpbA)
 
 You may also download the html page and open it locally, it's a single page with no dependencies.
+
+## References
+
+* https://wiki.pine64.org/wiki/Pinecil Pine64 official wiki (check out Development Projects section about me!)
+* https://github.com/NordicSemiconductor/bluetooth-numbers-database Nordic BLE database, may be useful
+* https://ralim.github.io/IronOS/ official IronOS repository
+* https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron/ Buy Pinecil V2 here
+* https://github.com/Ralim/IronOS/discussions/1257 all Aliexpress's pinecils are conterfeit/not V2
