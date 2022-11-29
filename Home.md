@@ -19,6 +19,6 @@ You may also download the html page and open it locally, it's a single page with
 
 * https://wiki.pine64.org/wiki/Pinecil Pine64 official wiki (check out Development Projects section about me!)
 * https://github.com/NordicSemiconductor/bluetooth-numbers-database Nordic BLE database, may be useful
-* https://ralim.github.io/IronOS/ official IronOS repository
+* https://ralim.github.io/IronOS/ official IronOS repository (usually in sync so you can try releases from there)
 * https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron/ Buy Pinecil V2 here
 * https://github.com/Ralim/IronOS/discussions/1257 all Aliexpress's pinecils are conterfeit/not V2
