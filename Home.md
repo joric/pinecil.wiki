@@ -22,3 +22,5 @@ You may also download the html page and open it locally, it's a single page with
 * https://ralim.github.io/IronOS/ official IronOS repository (usually in sync so you can try releases from there)
 * https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron/ Buy Pinecil V2 here
 * https://github.com/Ralim/IronOS/discussions/1257 all Aliexpress's pinecils are conterfeit/not V2
+* https://pinecil.pine64.org/ Pinecil V2 authenticity checker
+* https://www.jbctools.com/jbcsoftware.html BLE-enabled JBC b-Iron (direct links to APK/iOS software)
