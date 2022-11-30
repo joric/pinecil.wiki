@@ -13,8 +13,6 @@ Video:
 
 [![](http://img.youtube.com/vi/damRcWwXpbA/hqdefault.jpg)](https://youtu.be/damRcWwXpbA)
 
-You may also download the html page and open it locally, it's a single page with no dependencies.
-
 ## References
 
 * https://wiki.pine64.org/wiki/Pinecil Pine64 official wiki (check out Development Projects section about me!)
