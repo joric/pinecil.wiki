@@ -15,7 +15,7 @@ Video:
 
 ## References
 
-* https://wiki.pine64.org/wiki/Pinecil Pine64 official wiki (check out Development Projects section about me!)
+* https://wiki.pine64.org/wiki/Pinecil Pine64 official wiki (check out Development Projects section)
 * https://github.com/NordicSemiconductor/bluetooth-numbers-database Nordic BLE database, may be useful
 * https://ralim.github.io/IronOS/ official IronOS repository (usually in sync so you can try releases from there)
 * https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron/ Buy Pinecil V2 here
