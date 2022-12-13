@@ -1,6 +1,6 @@
 Welcome to Joric's Pinecil wiki!
 
-## How to use Pinecil V2 Bluetooth Client
+## How to use
 
 * Download [Pinecilv2_EN.bin](https://github.com/joric/IronOS/releases/latest/download/Pinecilv2_EN.bin).
 * Download Blisp flasher: [Windows](https://github.com/joric/blisp/releases/latest/download/blisp-win64.zip), [Linux](https://github.com/joric/blisp/releases/latest/download/blisp-linux.tgz)
