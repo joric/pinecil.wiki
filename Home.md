@@ -12,6 +12,8 @@ Welcome to Joric's Pinecil wiki!
 * See https://wiki.pine64.org/wiki/Pinecil#Firmware for other firmware (BLE branch should be compatible).
 * To roll back changes, flash stock [pinecilv2-release-2.18.zip](https://github.com/joric/IronOS/releases/download/v2.18/pinecilv2-release-2.18.zip) or [dev-2.20](https://github.com/joric/IronOS/releases/tag/dev-1444f9).
 
+You can open the page locally, it's a single page with no dependencies.
+
 Video:
 
 [![](http://img.youtube.com/vi/damRcWwXpbA/hqdefault.jpg)](https://youtu.be/damRcWwXpbA)
