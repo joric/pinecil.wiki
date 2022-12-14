@@ -6,7 +6,7 @@ Welcome to Joric's Pinecil wiki!
 * Download Blisp flasher: [Windows](https://github.com/joric/blisp/releases/latest/download/blisp-win64.zip), [Linux](https://github.com/joric/blisp/releases/latest/download/blisp-linux.tgz)
 * Hold "-" button, connect to USB; flash firmware with `blisp write -c bl70x --reset Pinecilv2_EN.bin`.
 * Open https://joric.github.io/pinecil press connect button, choose "Pinecil".
-* You can open the page locally, it's a single page with no dependencies.
+* You can also save and open the page locally, it's a single page with no dependencies.
 
 ## Troubleshooting
 * If it doesn't show up in the browser explorer - check device name, unpair/disconnect it from elsewhere.
