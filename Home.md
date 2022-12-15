@@ -2,7 +2,7 @@ Welcome to Joric's Pinecil wiki!
 
 ## How to use
 
-* Download [Pinecilv2_EN.bin](https://github.com/joric/IronOS/releases/latest/download/Pinecilv2_EN.bin) (the latest BLE release in my repository).
+* Download [Pinecilv2_EN.bin](https://github.com/joric/IronOS/releases/latest/download/Pinecilv2_EN.bin) (the latest compatible BLE release in my repository).
 * Download Blisp flasher binaries, my repository: [Windows](https://github.com/joric/blisp/releases/latest/download/blisp-win64.zip), [Linux](https://github.com/joric/blisp/releases/latest/download/blisp-linux.tgz)
 * Hold "-" button, connect to USB; flash firmware with `blisp write -c bl70x --reset Pinecilv2_EN.bin`.
 * Open https://joric.github.io/pinecil press connect button, choose "Pinecil".
