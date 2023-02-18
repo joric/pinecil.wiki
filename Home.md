@@ -1,5 +1,7 @@
 Welcome to Joric's Pinecil wiki!
 
+**New!** there's a fork with a dark theme here: https://pips801.github.io/pinecil/
+
 ## How to use
 
 * Download [Pinecilv2_EN.bin](https://github.com/joric/IronOS/releases/latest/download/Pinecilv2_EN.bin) (this is the latest [IronOS BLE](https://github.com/ralim/IronOS/tree/BLE) binary hosted in my repository)
