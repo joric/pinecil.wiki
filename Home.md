@@ -15,6 +15,8 @@ Welcome to Joric's Pinecil wiki!
 
 **New!** there's a fork with a dark theme here: https://pips801.github.io/pinecil
 
+## Video
+
 [![](http://img.youtube.com/vi/damRcWwXpbA/hqdefault.jpg)](https://youtu.be/damRcWwXpbA)
 
 ## References
