@@ -17,8 +17,6 @@ Welcome to Joric's Pinecil wiki!
 
 [![](http://img.youtube.com/vi/damRcWwXpbA/hqdefault.jpg)](https://youtu.be/damRcWwXpbA)
 
-**New!** there's a fork with a dark theme here: https://pips801.github.io/pinecil
-
 ## References
 
 * https://wiki.pine64.org/wiki/Pinecil Pine64 official wiki (check out Development Projects section)
@@ -28,3 +26,4 @@ Welcome to Joric's Pinecil wiki!
 * https://github.com/Ralim/IronOS/discussions/1257 all Aliexpress's pinecils are conterfeit/not V2
 * https://pinecil.pine64.org/ Pinecil V2 authenticity checker
 * https://www.jbctools.com/jbcsoftware.html BLE-enabled JBC b-Iron (direct links to APK/iOS software)
+* **New!** there's a fork with a dark theme here: https://pips801.github.io/pinecil
