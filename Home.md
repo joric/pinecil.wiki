@@ -1,7 +1,5 @@
 Welcome to Joric's Pinecil wiki!
 
-**New!** there's a fork with a dark theme here: https://pips801.github.io/pinecil
-
 ## How to use
 
 * Download [Pinecilv2_EN.bin](https://github.com/joric/IronOS/releases/latest/download/Pinecilv2_EN.bin) (this is the latest [IronOS BLE](https://github.com/ralim/IronOS/tree/BLE) binary hosted in my repository)
@@ -9,6 +7,8 @@ Welcome to Joric's Pinecil wiki!
 * Hold "-" button, connect to USB; flash firmware with `blisp write -c bl70x --reset Pinecilv2_EN.bin`.
 * Open https://joric.github.io/pinecil press connect button, choose "Pinecil"
 * You can also save and open the page locally, it's a single page with no dependencies
+
+**New!** there's a fork with a dark theme here: https://pips801.github.io/pinecil
 
 ## Troubleshooting
 * If it doesn't show up in the browser explorer - check device name, unpair/disconnect it from elsewhere.
