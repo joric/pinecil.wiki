@@ -1,6 +1,6 @@
 Welcome to Joric's Pinecil wiki!
 
-**New!** there's a fork with a dark theme here: https://pips801.github.io/pinecil/
+**New!** there's a fork with a dark theme here: https://pips801.github.io/pinecil
 
 ## How to use
 
