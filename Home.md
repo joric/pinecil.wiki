@@ -26,4 +26,5 @@ Welcome to Joric's Pinecil wiki!
 * https://github.com/Ralim/IronOS/discussions/1257 all Aliexpress's pinecils are conterfeit/not V2
 * https://pinecil.pine64.org/ Pinecil V2 authenticity checker
 * https://www.jbctools.com/jbcsoftware.html BLE-enabled JBC b-Iron (direct links to APK/iOS software)
-* **New!** there's a fork with a dark theme here: https://pips801.github.io/pinecil
+* **New!** https://pips801.github.io/pinecil a fork with a dark theme
+* **New!** https://github.com/builder555/PineSAM pinecil settings and menus, needs python
