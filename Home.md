@@ -9,7 +9,7 @@ Welcome to Joric's Pinecil wiki!
 * You can also save and open the page locally, it's a single page with no dependencies
 
 ## Troubleshooting
-* If it doesn't show up in the browser explorer - check device name, unpair/disconnect it from elsewhere.
+* If it doesn't show up in the browser explorer - **unpair it from Windows**
 * See https://wiki.pine64.org/wiki/Pinecil#Firmware for other firmware (BLE branch should be compatible).
 * To roll back changes, flash stock [pinecilv2-release-2.18.zip](https://github.com/joric/IronOS/releases/download/v2.18/pinecilv2-release-2.18.zip) or [dev-2.20](https://github.com/joric/IronOS/releases/tag/dev-1444f9).
 
