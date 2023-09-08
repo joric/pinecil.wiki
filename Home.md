@@ -1,13 +1,5 @@
 Welcome to Joric's Pinecil wiki!
 
-## Specifications
-
-See https://wiki.pine64.org/wiki/Pinecil#Pinecil_V2
-
-* Display: OLED White Color Monochrome Display 0.69" 96x16 pixels
-* Chipset: Bouffalo BL-706
-* CPU: 32-bit RV32IMAFC RISC-V “SiFive E24 Core” @ 144 MHz
-
 ## How to use
 
 * Download [Pinecilv2_EN.bin](https://github.com/joric/IronOS/releases/latest/download/Pinecilv2_EN.bin) ([my fork](https://github.com/joric/IronOS) of [IronOS BLE](https://github.com/ralim/IronOS/tree/BLE)), or official release: https://github.com/Ralim/IronOS/releases
@@ -24,6 +16,14 @@ See https://wiki.pine64.org/wiki/Pinecil#Pinecil_V2
 ## Video
 
 [![](http://img.youtube.com/vi/damRcWwXpbA/hqdefault.jpg)](https://youtu.be/damRcWwXpbA)
+
+## Specifications
+
+See https://wiki.pine64.org/wiki/Pinecil#Pinecil_V2
+
+* Display: OLED White Color Monochrome Display 0.69" 96x16 pixels
+* Chipset: Bouffalo BL-706
+* CPU: 32-bit RV32IMAFC RISC-V “SiFive E24 Core” @ 144 MHz
 
 ## References
 
