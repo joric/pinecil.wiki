@@ -24,7 +24,7 @@ See https://wiki.pine64.org/wiki/Pinecil#Pinecil_V2
 * Display: OLED White Color Monochrome Display 0.69" 96x16 pixels
 * Chipset: Bouffalo BL-706
 * CPU: 32-bit RV32IMAFC RISC-V “SiFive E24 Core” @ 144 MHz
-* Digital Three-axis Pedometer SC7A20TR
+* Accelerometer: triaxial micromechanical digital SC7A20TR
 
 ## References
 
