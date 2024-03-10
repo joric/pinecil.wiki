@@ -1,9 +1,5 @@
 Welcome to Joric's Pinecil wiki!
 
-> [!IMPORTANT]  
-Latest update requires the current version of IronOS (v2.22)
-[IronOS (v2.22)](https://github.com/Ralim/IronOS/releases/tag/v2.22).
-
 ## How to use
 
 * Download [Pinecilv2_EN.bin](https://github.com/joric/IronOS/releases/latest/download/Pinecilv2_EN.bin) ([my fork](https://github.com/joric/IronOS) of [IronOS BLE](https://github.com/ralim/IronOS/tree/BLE)), or official release: https://github.com/Ralim/IronOS/releases
