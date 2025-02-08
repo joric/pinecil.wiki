@@ -1,5 +1,7 @@
 Welcome to Joric's Pinecil wiki!
 
+* Live demo: https://joric.github.io/pinecil
+
 ## How to use
 
 * Download [Pinecilv2_EN.bin](https://github.com/joric/IronOS/releases/latest/download/Pinecilv2_EN.bin) ([my fork](https://github.com/joric/IronOS)), or official release (recommended): https://github.com/Ralim/IronOS/releases
