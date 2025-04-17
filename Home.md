@@ -33,6 +33,7 @@ See https://wiki.pine64.org/wiki/Pinecil#Pinecil_V2
 There's a way to set up Home Assistant to communicate with Pinecil. You will need ESP-WROOM-32 board.
 
 * https://thepotato.tech/posts/smarthome-soldering-iron-pinecil-homeassistant-esphome/
+* https://github.com/TomW1605/esphome_pinecilv2_ble
 * https://github.com/TomW1605/esphome_pinecilv2_ble/blob/main/esphome_pinecilv2_ble.yaml
 
 ![hass-soldering](https://github.com/user-attachments/assets/b4cdd9ac-61cc-4679-ad9e-60ab2e1b38a8)
