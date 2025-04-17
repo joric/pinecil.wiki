@@ -28,6 +28,14 @@ See https://wiki.pine64.org/wiki/Pinecil#Pinecil_V2
 * CPU: 32-bit RV32IMAFC RISC-V “SiFive E24 Core” @ 144 MHz, 132kB RAM, 192 kB Flash
 * Accelerometer: triaxial micromechanical digital SC7A20TR
 
+## Home Assistant Setup with ESPHome
+
+There's a way to set up Home Assistant to communicate with Pinecil.
+
+* https://thepotato.tech/posts/smarthome-soldering-iron-pinecil-homeassistant-esphome/
+
+![hass-soldering](https://github.com/user-attachments/assets/b4cdd9ac-61cc-4679-ad9e-60ab2e1b38a8)
+
 ## References
 
 * https://wiki.pine64.org/wiki/Pinecil Pine64 official wiki (check out Development Projects section)
