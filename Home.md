@@ -30,7 +30,7 @@ See https://wiki.pine64.org/wiki/Pinecil#Pinecil_V2
 
 ## Home Assistant Setup with ESPHome
 
-There's a way to set up Home Assistant to communicate with Pinecil.
+There's a way to set up Home Assistant to communicate with Pinecil. You will need ESP-WROOM-32 board.
 
 * https://thepotato.tech/posts/smarthome-soldering-iron-pinecil-homeassistant-esphome/
 
